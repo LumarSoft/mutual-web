@@ -10,6 +10,10 @@
   body {
     @apply bg-ivory-100 font-sans text-ink-900;
   }
+  /* The page stays put behind an open dialog */
+  html:has(dialog[open]) {
+    overflow: hidden;
+  }
   ::selection {
     @apply bg-gold-300 text-pine-950;
   }
