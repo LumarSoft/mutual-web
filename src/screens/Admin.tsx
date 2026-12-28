@@ -7,6 +7,7 @@ import { toast } from "sonner";
 import { Check, CloudUpload, FileSpreadsheet, LoaderCircle, Trophy, UserRound, X } from "lucide-react";
 import { AppHeader } from "@/components/AppHeader";
 import { CountUp } from "@/components/CountUp";
+import { NewYearGreeting } from "@/components/NewYearGreeting";
 import { Page, tile } from "@/components/Page";
 import { useRouter } from "next/navigation";
 import { ApiError, getResumen, readExcel, SessionExpiredError, uploadPadron } from "@/lib/api";
@@ -16,7 +17,12 @@ import { useRequireRole, useSession } from "@/lib/session";
 export default function AdminPage() {
   const session = useRequireRole("admin");
   if (!session) return null;
-  return <AdminDashboard admin={session.admin} />;
+  return (
+    <>
+      <AdminDashboard admin={session.admin} />
+      <NewYearGreeting />
+    </>
+  );
 }
 
 function AdminDashboard({ admin }: { admin: Admin }) {
