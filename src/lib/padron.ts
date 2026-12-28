@@ -1,5 +1,5 @@
 // Padrón data model and pure helpers, shared by the browser and the API routes.
-// Same Firestore layout as the previous system (mutual-web): one document per
+// Same Firestore layout as the previous system: one document per
 // Excel row in "users", admins in "admins" keyed by their Auth uid.
 
 // Excel cells left empty are stored as the string "undefined"
