@@ -1,6 +1,6 @@
-# mutual-web-demo
+# mutual-web
 
-New portal for the Centro de Suboficiales Retirados y Pensionados (Gendarmería Nacional), built with Next.js and deployed on Vercel. It uses the same Firebase project and Firestore layout as `mutual-web`.
+Portal for the Centro de Suboficiales Retirados y Pensionados (Gendarmería Nacional), built with Next.js and deployed on Vercel. It replaced an older Vite app that had this same name, and keeps its Firebase project and Firestore layout.
 
 - `/` — login. Socios enter with bono + documento; admins with email + password (Firebase Auth, plus a document in `admins` with their uid).
 - `/socio` — socio dashboard: bono, cuotas, premios and the date of the padrón.
